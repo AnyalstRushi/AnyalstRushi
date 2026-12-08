@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/rushi-hero.svg" alt="Rushi | AI & Data Engineering | Python, Azure, SQL and Automation" width="900" />
+  <img src="./assets/rushi-hero.svg" alt="Rushi | AI & Data Engineering | Python, Azure, SQL and Automation" width="960" />
 </p>
 
 ### Featured projects
