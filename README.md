@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/rushi-hero.svg" width="960" alt="Anylst Rushi — Data Engineering and Applied AI portfolio banner" />
+  <img src="./assets/profile-card.svg" alt="Anylst Rushi — animated Spider-Man GitHub profile card" width="900" />
 </p>
 
 ## Featured repositories

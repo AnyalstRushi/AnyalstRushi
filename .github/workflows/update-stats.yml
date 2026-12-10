@@ -33,12 +33,12 @@ jobs:
           node-version: "22"
 
       # Always use live GitHub data in CI. Local demo snapshot is USE_MOCK default.
-      # CARD_THEME: set Actions variable to cat / spiderman / batman, or leave empty for random.
+      # CARD_THEME defaults to spiderman; override with an Actions variable or the manual run input.
       - name: Generate SVG card
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_USERNAME: ${{ vars.GH_USERNAME || github.repository_owner }}
-          CARD_THEME: ${{ inputs.theme || vars.CARD_THEME }}
+          CARD_THEME: ${{ inputs.theme || vars.CARD_THEME || 'spiderman' }}
           USE_MOCK: "0"
         run: node scripts/generate-cards.mjs
 
