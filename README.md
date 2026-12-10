@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/rushi-hero.svg" alt="Rushi | AI & Data Engineering | Python, Azure, SQL and Automation" width="960" />
+  <img src="https://raw.githubusercontent.com/DinonowDev/github-profile-landing/main/assets/examples/spiderman.gif" width="960" />
 </p>
 
 ### Featured projects
