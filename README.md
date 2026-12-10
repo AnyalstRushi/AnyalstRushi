@@ -1,15 +1,38 @@
+<h1 align="center">Anylst Rushi</h1>
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/DinonowDev/github-profile-landing/main/assets/examples/spiderman.gif" width="960" />
+  <strong>Rushikesh Wavhal</strong><br />
+  Data Engineering · Applied AI · Cloud Automation<br />
+  Pune, Maharashtra, India
 </p>
 
-### Featured projects
+<p align="center">
+  <img src="./assets/rushi-hero.svg" width="960" alt="Anylst Rushi — Data Engineering and Applied AI portfolio banner" />
+</p>
 
-| Project | What I built |
-| --- | --- |
-| [RouteLake](https://github.com/AnyalstRushi/routelake) | A cost-aware lakehouse control plane for Snowflake and Databricks. |
-| [DataPilot AI](https://github.com/AnyalstRushi/datapilot-ai) | An n8n AI agent prototype for spreadsheet Q&A and Gmail automation. |
-| [CareerSage AI](https://github.com/AnyalstRushi/careersage-ai) | A RAG API that answers career questions with citations and analyzes résumé skill gaps. |
+## Featured repositories
+
+### 01 · [CareerSage AI](https://github.com/AnyalstRushi/careersage-ai)
+A Python API that uses retrieval-augmented generation (RAG) to answer career questions with citations and identify résumé skill gaps.
+
+### 02 · [AegisNet Edge AI](https://github.com/AnyalstRushi/aegisnet_edge_ai)
+An edge security project that uses lightweight models to detect threats on-device without relying on cloud inference.
+
+### 03 · [RouteLake](https://github.com/AnyalstRushi/routelake)
+A cost-aware lakehouse control plane for Snowflake and Databricks. It explores how cost and data quality can inform where a workload runs.
+
+### 04 · [LakehouseGuard](https://github.com/AnyalstRushi/lakehouseguard)
+A lakehouse reliability project that uses data contracts to set expectations for incoming data and explores how pipelines can recover when checks fail.
+
+### 05 · [OLA RideOps Intelligence](https://github.com/AnyalstRushi/ola-rideops-intelligence)
+A mobility analytics project built on synthetic ride-booking data. It combines data quality checks, operational reporting, and risk analysis.
+
+## About me
+
+I'm Rushikesh Wavhal, based in Pune. I build data engineering and applied AI projects around practical questions: Can I trust this dataset? Where should this workload run? Can I verify the source behind this AI answer?
+
+- Data engineering: Python, SQL, Azure Data Factory, Azure Databricks, PySpark, and ADLS Gen2
+- Applied AI and automation: RAG, n8n, and REST APIs
+- Analytics: Power BI and spreadsheet workflows
 
 [View all repositories](https://github.com/AnyalstRushi?tab=repositories)
-
-Theme credit: [AmirHossein Rezaei (DinonowDev)](https://github.com/DinonowDev) · [Original Spider-Man curtain demo](./assets/examples/spiderman.gif) · [MIT License](./LICENSE)
