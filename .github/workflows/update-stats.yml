@@ -32,7 +32,7 @@ jobs:
         with:
           node-version: "22"
 
-      # Content-only branding: swaps card text (name, subtitle, socials) at build time.
+      # Content-only branding: swaps card text (name, subtitle, info line) at build time.
       # Animation, curtain theme and layout code are not touched.
       - name: Apply Anylst Rushi branding
         env:
@@ -50,13 +50,13 @@ jobs:
             s = s.split(a).join(b);
           };
           const e = process.env;
-          const soc = (h, u) => '{ handle: ' + JSON.stringify(h || '') + ', url: ' + JSON.stringify(u || '') + ' }';
+          const soc = (h, u) => '{ handle: ' + JSON.stringify(h) + ', url: ' + JSON.stringify(u || '') + ' }';
           rep('name: user.name || user.login,', 'name: "Anylst Rushi",');
-          rep('bio: (user.bio || "Front-end Developer")', 'bio: ("Data Engineer · AI")');
-          rep('location: user.location || "",', 'location: "Pune",');
+          rep('bio: (user.bio || "Front-end Developer")', 'bio: ("Data Engineer · AI Automation")');
+          rep('location: user.location || "",', 'location: "Pune, India",');
           rep('status: user.status?.message || "",', 'status: "Open to work",');
-          rep('telegram: { handle: "@dinonow", url: "https://t.me/dinonow" }', 'telegram: ' + soc(e.TELEGRAM_HANDLE, e.TELEGRAM_URL));
-          rep('linkedin: { handle: "linkedin/in/dinonow", url: "https://www.linkedin.com/in/dinonow" }', 'linkedin: ' + soc(e.LINKEDIN_HANDLE, e.LINKEDIN_URL));
+          rep('telegram: { handle: "@dinonow", url: "https://t.me/dinonow" }', 'telegram: ' + soc(e.TELEGRAM_HANDLE || 'Python · SQL · Azure', e.TELEGRAM_URL));
+          rep('linkedin: { handle: "linkedin/in/dinonow", url: "https://www.linkedin.com/in/dinonow" }', 'linkedin: ' + soc(e.LINKEDIN_HANDLE || 'Databricks · n8n · RAG', e.LINKEDIN_URL));
           rep('github: { handle: "github.com/DinonowDev", url: "https://github.com/DinonowDev" }', 'github: ' + soc('github.com/AnyalstRushi', 'https://github.com/AnyalstRushi'));
           fs.writeFileSync(f, s);
           EOF
