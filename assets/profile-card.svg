@@ -60,62 +60,62 @@
   
     <text x="16" y="26" fill="#a1a1aa" font-size="10" letter-spacing="0.08em" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">CONTRIBUTION ACTIVITY</text>
     <g transform="translate(16,44)"><rect width="8" height="8" rx="2" x="219" y="0" fill="#5eead4">
-  <animate attributeName="x" values="219;219;410;410;219" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.6s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
+  <animate attributeName="x" values="219;219;400;400;219" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.6s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
   <animate attributeName="y" values="0;0;0;0;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.6s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
   <animate attributeName="fill" values="#5eead4;#5eead4;#115e59;#115e59;#5eead4" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.6s"/>
 </rect>
 <rect width="8" height="8" rx="2" x="229" y="0" fill="#5eead4">
-  <animate attributeName="x" values="229;229;410;410;229" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.63s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
+  <animate attributeName="x" values="229;229;400;400;229" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.63s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
   <animate attributeName="y" values="0;0;10;10;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.63s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
   <animate attributeName="fill" values="#5eead4;#5eead4;#115e59;#115e59;#5eead4" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.63s"/>
 </rect>
 <rect width="8" height="8" rx="2" x="239" y="0" fill="#5eead4">
-  <animate attributeName="x" values="239;239;420;420;239" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.66s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
+  <animate attributeName="x" values="239;239;410;410;239" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.66s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
   <animate attributeName="y" values="0;0;20;20;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.66s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
   <animate attributeName="fill" values="#5eead4;#5eead4;#115e59;#115e59;#5eead4" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.66s"/>
 </rect>
 <rect width="8" height="8" rx="2" x="209" y="10" fill="#5eead4">
-  <animate attributeName="x" values="209;209;420;420;209" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.69s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
+  <animate attributeName="x" values="209;209;410;410;209" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.69s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
   <animate attributeName="y" values="10;10;30;30;10" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.69s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
   <animate attributeName="fill" values="#5eead4;#5eead4;#115e59;#115e59;#5eead4" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.69s"/>
 </rect>
 <rect width="8" height="8" rx="2" x="249" y="10" fill="#5eead4">
-  <animate attributeName="x" values="249;249;420;420;249" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.72s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
+  <animate attributeName="x" values="249;249;410;410;249" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.72s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
   <animate attributeName="y" values="10;10;60;60;10" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.72s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
   <animate attributeName="fill" values="#5eead4;#5eead4;#14b8a6;#14b8a6;#5eead4" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.72s"/>
 </rect>
 <rect width="8" height="8" rx="2" x="209" y="20" fill="#5eead4">
-  <animate attributeName="x" values="209;209;440;440;209" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.75s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
+  <animate attributeName="x" values="209;209;430;430;209" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.75s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
   <animate attributeName="y" values="20;20;30;30;20" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.75s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
   <animate attributeName="fill" values="#5eead4;#5eead4;#115e59;#115e59;#5eead4" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.75s"/>
 </rect>
 <rect width="8" height="8" rx="2" x="249" y="20" fill="#5eead4">
-  <animate attributeName="x" values="249;249;440;440;249" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.78s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
+  <animate attributeName="x" values="249;249;430;430;249" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.78s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
   <animate attributeName="y" values="20;20;40;40;20" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.78s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
   <animate attributeName="fill" values="#5eead4;#5eead4;#115e59;#115e59;#5eead4" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.78s"/>
 </rect>
 <rect width="8" height="8" rx="2" x="219" y="30" fill="#5eead4">
-  <animate attributeName="x" values="219;219;470;470;219" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.81s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
+  <animate attributeName="x" values="219;219;460;460;219" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.81s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
   <animate attributeName="y" values="30;30;40;40;30" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.81s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
   <animate attributeName="fill" values="#5eead4;#5eead4;#115e59;#115e59;#5eead4" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.81s"/>
 </rect>
 <rect width="8" height="8" rx="2" x="229" y="30" fill="#5eead4">
-  <animate attributeName="x" values="229;229;470;470;229" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.84s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
+  <animate attributeName="x" values="229;229;460;460;229" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.84s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
   <animate attributeName="y" values="30;30;50;50;30" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.84s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
   <animate attributeName="fill" values="#5eead4;#5eead4;#14b8a6;#14b8a6;#5eead4" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.84s"/>
 </rect>
 <rect width="8" height="8" rx="2" x="239" y="30" fill="#5eead4">
-  <animate attributeName="x" values="239;239;480;480;239" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.87s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
+  <animate attributeName="x" values="239;239;470;470;239" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.87s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
   <animate attributeName="y" values="30;30;0;0;30" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.87s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
   <animate attributeName="fill" values="#5eead4;#5eead4;#5eead4;#5eead4;#5eead4" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.87s"/>
 </rect>
 <rect width="8" height="8" rx="2" x="249" y="30" fill="#5eead4">
-  <animate attributeName="x" values="249;249;480;480;249" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.9s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
+  <animate attributeName="x" values="249;249;470;470;249" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.9s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
   <animate attributeName="y" values="30;30;10;10;30" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.9s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
   <animate attributeName="fill" values="#5eead4;#5eead4;#5eead4;#5eead4;#5eead4" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.9s"/>
 </rect>
 <rect width="8" height="8" rx="2" x="249" y="40" fill="#5eead4">
-  <animate attributeName="x" values="249;249;510;510;249" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.93s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
+  <animate attributeName="x" values="249;249;500;500;249" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.93s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
   <animate attributeName="y" values="40;40;20;20;40" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.93s" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
   <animate attributeName="fill" values="#5eead4;#5eead4;#115e59;#115e59;#5eead4" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.93s"/>
 </rect>
@@ -989,12 +989,6 @@
 <rect width="8" height="8" rx="2" x="390" y="60" fill="#1c1c22" opacity="0">
   <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.87s"/>
 </rect>
-<rect width="8" height="8" rx="2" x="400" y="0" fill="#1c1c22" opacity="0">
-  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.6s"/>
-</rect>
-<rect width="8" height="8" rx="2" x="400" y="10" fill="#1c1c22" opacity="0">
-  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.61s"/>
-</rect>
 <rect width="8" height="8" rx="2" x="400" y="20" fill="#1c1c22" opacity="0">
   <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.62s"/>
 </rect>
@@ -1010,11 +1004,11 @@
 <rect width="8" height="8" rx="2" x="400" y="60" fill="#1c1c22" opacity="0">
   <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.66s"/>
 </rect>
-<rect width="8" height="8" rx="2" x="410" y="20" fill="#1c1c22" opacity="0">
-  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.69s"/>
+<rect width="8" height="8" rx="2" x="410" y="0" fill="#1c1c22" opacity="0">
+  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.67s"/>
 </rect>
-<rect width="8" height="8" rx="2" x="410" y="30" fill="#1c1c22" opacity="0">
-  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.7s"/>
+<rect width="8" height="8" rx="2" x="410" y="10" fill="#1c1c22" opacity="0">
+  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.68s"/>
 </rect>
 <rect width="8" height="8" rx="2" x="410" y="40" fill="#1c1c22" opacity="0">
   <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.71s"/>
@@ -1022,20 +1016,26 @@
 <rect width="8" height="8" rx="2" x="410" y="50" fill="#1c1c22" opacity="0">
   <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.72s"/>
 </rect>
-<rect width="8" height="8" rx="2" x="410" y="60" fill="#1c1c22" opacity="0">
-  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.73s"/>
-</rect>
 <rect width="8" height="8" rx="2" x="420" y="0" fill="#1c1c22" opacity="0">
   <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.74s"/>
 </rect>
 <rect width="8" height="8" rx="2" x="420" y="10" fill="#1c1c22" opacity="0">
   <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.75s"/>
 </rect>
+<rect width="8" height="8" rx="2" x="420" y="20" fill="#1c1c22" opacity="0">
+  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.76s"/>
+</rect>
+<rect width="8" height="8" rx="2" x="420" y="30" fill="#1c1c22" opacity="0">
+  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.77s"/>
+</rect>
 <rect width="8" height="8" rx="2" x="420" y="40" fill="#1c1c22" opacity="0">
   <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.78s"/>
 </rect>
 <rect width="8" height="8" rx="2" x="420" y="50" fill="#1c1c22" opacity="0">
   <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.79s"/>
+</rect>
+<rect width="8" height="8" rx="2" x="420" y="60" fill="#1c1c22" opacity="0">
+  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.8s"/>
 </rect>
 <rect width="8" height="8" rx="2" x="430" y="0" fill="#1c1c22" opacity="0">
   <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.81s"/>
@@ -1045,12 +1045,6 @@
 </rect>
 <rect width="8" height="8" rx="2" x="430" y="20" fill="#1c1c22" opacity="0">
   <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.83s"/>
-</rect>
-<rect width="8" height="8" rx="2" x="430" y="30" fill="#1c1c22" opacity="0">
-  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.84s"/>
-</rect>
-<rect width="8" height="8" rx="2" x="430" y="40" fill="#1c1c22" opacity="0">
-  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.85s"/>
 </rect>
 <rect width="8" height="8" rx="2" x="430" y="50" fill="#1c1c22" opacity="0">
   <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.86s"/>
@@ -1066,6 +1060,12 @@
 </rect>
 <rect width="8" height="8" rx="2" x="440" y="20" fill="#1c1c22" opacity="0">
   <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.62s"/>
+</rect>
+<rect width="8" height="8" rx="2" x="440" y="30" fill="#1c1c22" opacity="0">
+  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.63s"/>
+</rect>
+<rect width="8" height="8" rx="2" x="440" y="40" fill="#1c1c22" opacity="0">
+  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.64s"/>
 </rect>
 <rect width="8" height="8" rx="2" x="440" y="50" fill="#1c1c22" opacity="0">
   <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.65s"/>
@@ -1106,20 +1106,8 @@
 <rect width="8" height="8" rx="2" x="460" y="30" fill="#1c1c22" opacity="0">
   <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.77s"/>
 </rect>
-<rect width="8" height="8" rx="2" x="460" y="40" fill="#1c1c22" opacity="0">
-  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.78s"/>
-</rect>
-<rect width="8" height="8" rx="2" x="460" y="50" fill="#1c1c22" opacity="0">
-  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.79s"/>
-</rect>
 <rect width="8" height="8" rx="2" x="460" y="60" fill="#1c1c22" opacity="0">
   <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.8s"/>
-</rect>
-<rect width="8" height="8" rx="2" x="470" y="0" fill="#1c1c22" opacity="0">
-  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.81s"/>
-</rect>
-<rect width="8" height="8" rx="2" x="470" y="10" fill="#1c1c22" opacity="0">
-  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.82s"/>
 </rect>
 <rect width="8" height="8" rx="2" x="470" y="20" fill="#1c1c22" opacity="0">
   <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.83s"/>
@@ -1127,8 +1115,20 @@
 <rect width="8" height="8" rx="2" x="470" y="30" fill="#1c1c22" opacity="0">
   <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.84s"/>
 </rect>
+<rect width="8" height="8" rx="2" x="470" y="40" fill="#1c1c22" opacity="0">
+  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.85s"/>
+</rect>
+<rect width="8" height="8" rx="2" x="470" y="50" fill="#1c1c22" opacity="0">
+  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.86s"/>
+</rect>
 <rect width="8" height="8" rx="2" x="470" y="60" fill="#1c1c22" opacity="0">
   <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.87s"/>
+</rect>
+<rect width="8" height="8" rx="2" x="480" y="0" fill="#1c1c22" opacity="0">
+  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.6s"/>
+</rect>
+<rect width="8" height="8" rx="2" x="480" y="10" fill="#1c1c22" opacity="0">
+  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.61s"/>
 </rect>
 <rect width="8" height="8" rx="2" x="480" y="20" fill="#1c1c22" opacity="0">
   <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.62s"/>
@@ -1172,9 +1172,6 @@
 <rect width="8" height="8" rx="2" x="500" y="10" fill="#1c1c22" opacity="0">
   <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.75s"/>
 </rect>
-<rect width="8" height="8" rx="2" x="500" y="20" fill="#1c1c22" opacity="0">
-  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.76s"/>
-</rect>
 <rect width="8" height="8" rx="2" x="500" y="30" fill="#1c1c22" opacity="0">
   <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.77s"/>
 </rect>
@@ -1193,6 +1190,9 @@
 <rect width="8" height="8" rx="2" x="510" y="10" fill="#1c1c22" opacity="0">
   <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.82s"/>
 </rect>
+<rect width="8" height="8" rx="2" x="510" y="20" fill="#1c1c22" opacity="0">
+  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.83s"/>
+</rect>
 <rect width="8" height="8" rx="2" x="510" y="30" fill="#1c1c22" opacity="0">
   <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.84s"/>
 </rect>
@@ -1207,24 +1207,6 @@
 </rect>
 <rect width="8" height="8" rx="2" x="520" y="0" fill="#1c1c22" opacity="0">
   <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.6s"/>
-</rect>
-<rect width="8" height="8" rx="2" x="520" y="10" fill="#1c1c22" opacity="0">
-  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.61s"/>
-</rect>
-<rect width="8" height="8" rx="2" x="520" y="20" fill="#1c1c22" opacity="0">
-  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.62s"/>
-</rect>
-<rect width="8" height="8" rx="2" x="520" y="30" fill="#1c1c22" opacity="0">
-  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.63s"/>
-</rect>
-<rect width="8" height="8" rx="2" x="520" y="40" fill="#1c1c22" opacity="0">
-  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.64s"/>
-</rect>
-<rect width="8" height="8" rx="2" x="520" y="50" fill="#1c1c22" opacity="0">
-  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.65s"/>
-</rect>
-<rect width="8" height="8" rx="2" x="520" y="60" fill="#1c1c22" opacity="0">
-  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2407;0.463;0.8519;1" dur="10.799999999999999s" repeatCount="indefinite" begin="10.66s"/>
 </rect>
 
   <text x="264.0" y="94" text-anchor="middle" fill="#2dd4bf" font-size="11" font-weight="600" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">
@@ -1278,7 +1260,7 @@
 </g>
 
   <text x="18" y="492" fill="#52525b" font-size="9" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">by DinonowDev</text>
-  <text x="902" y="492" text-anchor="end" fill="#52525b" font-size="9" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">2026-12-19</text>
+  <text x="902" y="492" text-anchor="end" fill="#52525b" font-size="9" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">2026-12-20</text>
   
   <defs>
     <clipPath id="spidey-mask-clip">
