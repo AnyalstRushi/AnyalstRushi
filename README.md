@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://anyalstrushi.github.io/"><img alt="Open Instagram Bio" src="https://img.shields.io/badge/Instagram%20Bio-Open%20Live%20Page-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" /></a>
+</p>
+
 <h1 align="center">Anylst Rushi</h1>
 
 <p align="center">
